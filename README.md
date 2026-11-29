@@ -1,2 +1,2 @@
 # manuhome-releases
-ManuHome releases. Installers and their signatures, nothing else.
+ManuHome releases. Installers and their signatures.
